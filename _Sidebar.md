@@ -2,7 +2,7 @@
 
 ## General Information
 
-- [Installation](https://github.com/xShuuShii/RLCraft-Plugin/wiki/Installation)
+- [Installation](https://github.com/xShuuShii/RLCraft/wiki/Installation)
 - Commands
 - Permissions
 - Frequently Asked Questions
