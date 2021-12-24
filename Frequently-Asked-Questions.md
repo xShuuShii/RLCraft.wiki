@@ -4,19 +4,19 @@ Here are some FAQs which the dev are frequently asked and already answered
 Disclaimer: There some on the bottom are mine
 
 ## Navigation
-- [Is RLCraft compatible with plugin X?]
-- [How can I communicate with you?]
-- [Armor models aren't working.]
-- [I found a bug.]
-- [I have a suggestion.]
-- [Does this plugin work with Paper?]
-- [When will the next update be released?]
-- [Lightning dragon weapons have no texture.]
-- [Can you add inventory slots for the baubles?]
-- [Can you add free-roaming dragons?]
-- [Can you change the texture of the dragon and sea serpent?]
-- [Why are my crafting recipes not working?]
-- [I can't use flint knife to get fiber plant.]
+- [Is RLCraft compatible with plugin X?](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#is-rlcraft-compatible-with-plugin-x)
+- [How can I communicate with you?](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#how-can-i-communicate-with-you)
+- [Armor models aren't working.](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#armor-models-arent-working)
+- [I found a bug.](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#i-found-a-bug)
+- [I have a suggestion.](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#i-have-a-suggestion)
+- [Does this plugin work with Paper?](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#does-this-plugin-work-with-paper)
+- [When will the next update be released?](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#when-will-the-next-update-be-released)
+- [Lightning dragon weapons have no texture.](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#lightning-dragon-weapons-have-no-texture)
+- [Can you add inventory slots for the baubles?](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#can-you-add-inventory-slots-for-the-baubles)
+- [Can you add free-roaming dragons?](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#can-you-add-free-roaming-dragons)
+- [Can you change the texture of the dragon and sea serpent?](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#can-you-change-the-texture-of-the-dragon-and-sea-serpent)
+- [Why are my crafting recipes not working?](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#why-are-my-crafting-recipes-not-working)
+- [I can't use flint knife to get fiber plant.](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions#i-cant-use-flint-knife-to-get-fiber-plant)
 
 ## Is RLCraft compatible with plugin X? 
 
