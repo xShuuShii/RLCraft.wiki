@@ -24,6 +24,6 @@ The Flint Hatchet will be what you will use to break down your first trees, in o
 
 ![](https://static.wikia.nocookie.net/shivaxis-rlcraft/images/c/cd/Crafting_Flint_Hatchet.png/revision/latest/scale-to-width-down/180?cb=20190924000820)
 
-# Get a better Tool
+# Get a better tool
 
 Now you have everything you need, just craft a Wooden Pickaxe, get some stone and enjoy the plugin.
