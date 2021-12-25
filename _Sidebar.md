@@ -3,10 +3,10 @@
 ## General Information
 
 - [Installation](https://github.com/xShuuShii/RLCraft/wiki/Installation)
-- Commands
-- Permissions
-- Frequently Asked Questions
-- Known Issues
+- [Commands](https://github.com/xShuuShii/RLCraft/wiki/Commands)
+- [Permissions](https://github.com/xShuuShii/RLCraft/wiki/Permissions)
+- [Frequently Asked Questions](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions)
+- [Known Issues](https://github.com/xShuuShii/RLCraft/wiki/Known-Issues)
 
 ## How To Play
 
