@@ -19,7 +19,7 @@ This plugin has no dependencies so once you sorted out your server here is how t
 
 ## Updating RLCraft Plugin
 
-I recommend checking Spigot for Official releases instead of downloading Dev-Build
+I recommend checking Spigot for Dev-Build releases instead of downloading Spigot Official Releases
 
 But once you have the newest patch:
 
