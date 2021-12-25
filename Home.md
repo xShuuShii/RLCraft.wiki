@@ -1,4 +1,4 @@
-![](https://imgur.com/a/Yc2STsW)
+![](https://i.imgur.com/m8snN18.png)
 # Welcome to the RLCraft Plugin Wiki!
 ## Make yourself at home
 Check the right Side-bar for the needed information
