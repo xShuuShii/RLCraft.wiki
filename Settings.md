@@ -31,7 +31,7 @@ Example:
 
 **SeaSerpents**: `true`
 - `true`: Turn Elder Guardian into Sea Serpents which will drop Sea Serpents Scale for crafting.
-- `false: Return normal Elder Guardian and disable SS Scale drop.
+- `false`: Return normal Elder Guardian and disable SS Scale drop.
 
 **Witherbones**: `true`
 - `true`: Kill Wither Skeleton drop Witherbone for crafting.
