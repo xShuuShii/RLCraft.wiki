@@ -1,4 +1,4 @@
-#All Credits Go To
+# All Credits Go To
 
 All textures and gameplay idea credits go to:
 
