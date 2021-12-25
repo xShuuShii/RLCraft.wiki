@@ -13,6 +13,11 @@
 - Getting Started
 - Crafting Recipes
 
+## Configuration 
+
+- Settings (config.yml)
+- Resource Pack
+
 ## Plugin Modules
 
 - Fire And Ice
@@ -20,11 +25,6 @@
 - Bountiful Baubles
 - Spartan Weaponry
 - No Tree Punching
-
-## Configuration 
-
-- Settings (config.yml)
-- Resource Pack
 
 ## Other Infor
 
