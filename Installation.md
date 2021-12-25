@@ -31,3 +31,4 @@ But once you have the newest patch:
 
 ## Recommend Using Newest Dev-Build
 
+Join [RLCraft Discord](https://discord.gg/mMt3f4usqK) and head to `💻|Dev-log|` for newest dev-build version
