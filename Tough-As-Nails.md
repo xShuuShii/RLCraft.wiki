@@ -11,3 +11,8 @@ A temperature and thirst system has been added to increase the difficulty of the
 
 ![](https://proxy.spigotmc.org/ce6495d1df7156a8f1988e0cafe01c9742f816a2?url=https%3A%2F%2Fi.imgur.com%2Fy8ATGQo.png)
 > Only displayed if resource pack is used
+
+## Settings (toughasnails.yml)
+
+- Customize various aspects of the temperature and thirst systems
+- Time in ticks that the game will check, don't recommend changing unless the server is lagging severely
