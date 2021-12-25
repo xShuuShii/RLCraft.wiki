@@ -7,7 +7,7 @@
 - [Permissions](https://github.com/xShuuShii/RLCraft/wiki/Permissions)
 - [Frequently Asked Questions](https://github.com/xShuuShii/RLCraft/wiki/Frequently-Asked-Questions)
 - [Known Issues](https://github.com/xShuuShii/RLCraft/wiki/Known-Issues)
-- [Dev Releases](https://github.com/xShuuShii/RLCraft/wiki/DEV-Build)
+- [Update Logs](https://github.com/xShuuShii/RLCraft/wiki/DEV-Build)
 
 ## How To Play
 
