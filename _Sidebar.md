@@ -10,24 +10,24 @@
 
 ## How To Play
 
-- Getting Started
-- Crafting Recipes
+- [Getting Started](https://github.com/xShuuShii/RLCraft/wiki/Getting-Started)
+- [Crafting Recipes](https://github.com/xShuuShii/RLCraft/wiki/Crafting-Recipes)
 
 ## Configuration 
 
-- Settings (config.yml)
-- Resource Pack
+- [Settings (config.yml)](https://github.com/xShuuShii/RLCraft/wiki/Settings)
+- [Resource Pack](https://github.com/xShuuShii/RLCraft/wiki/Resource-Pack)
 
 ## Plugin Modules
 
-- Fire And Ice
-- Tough As Nails
-- Bountiful Baubles
-- Spartan Weaponry
-- No Tree Punching
+- [Fire And Ice](https://github.com/xShuuShii/RLCraft/wiki/Fire-And-Ice)
+- [Tough As Nails](https://github.com/xShuuShii/RLCraft/wiki/Tough-As-Nails)
+- [Bountiful Baubles](https://github.com/xShuuShii/RLCraft/wiki/Bountiful-Baubles)
+- [Spartan Weaponry](https://github.com/xShuuShii/RLCraft/wiki/Spartan-Weaponry)
+- [No Tree Punching](https://github.com/xShuuShii/RLCraft/wiki/No-Tree-Punching)
 
 ## Other Infor
 
-- Author
-- Support Discord
-- bStats Metrics Notice
+- [Author]
+- [Support Discord]
+- [bStats Metrics Notice]
