@@ -5,6 +5,8 @@ Some issues the dev is working on.
 # Not Fixed
 
 - Recipes for netherite spartan weapons do not work
+- Throwable weapons not throwable
+- Missing some crafting recipes
 
 # Fixed (On 1.2.1 dev-build)
 
