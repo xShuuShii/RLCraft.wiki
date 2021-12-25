@@ -56,3 +56,9 @@ Example:
 **ToughAsNails**: `true`
 - `true`: Enable thirst and temperature based on dayTime and biome
 - `false`: Vanilla Minecraft.
+
+## Miscellaneous
+
+** BStats: `true`
+- `true`: non-confidential server data will be recorded for use
+- `false`: No data will be recorded
