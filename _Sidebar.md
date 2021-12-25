@@ -28,5 +28,5 @@
 
 ## Other Infor
 
-- [Author]
-- [Credits]
+- [Author](https://github.com/xShuuShii/RLCraft/wiki/Author)
+- [Credits](https://github.com/xShuuShii/RLCraft/wiki/Credits)
