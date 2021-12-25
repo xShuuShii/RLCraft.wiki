@@ -1,6 +1,4 @@
-# All Credits Go To
-
-All textures and gameplay idea credits go to:
+# All textures and gameplay idea credits go to:
 
 **Raptorfarian** and **Alexthe666** of [Ice and Fire](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons)
 
