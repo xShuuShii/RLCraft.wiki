@@ -29,5 +29,4 @@
 ## Other Infor
 
 - [Author]
-- [Support Discord]
-- [bStats Metrics Notice]
+- [Credits]
