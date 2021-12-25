@@ -2,6 +2,13 @@
 
 Every recipe here belongs to Spartan Weaponry Module and at floor-level
 
+# Navigation
+- [Basic Crafting Materials](https://github.com/xShuuShii/RLCraft/wiki/Crafting-Recipes#basic-materials)
+- [Blade Weapons](https://github.com/xShuuShii/RLCraft/wiki/Crafting-Recipes#bladed-weapons)
+- [Blunt Weapons](https://github.com/xShuuShii/RLCraft/wiki/Crafting-Recipes#blunt-weapons)
+- [PoleArm Weapons](https://github.com/xShuuShii/RLCraft/wiki/Crafting-Recipes#polearm-weapons)
+- [Ranged Weapons](https://github.com/xShuuShii/RLCraft/wiki/Crafting-Recipes#ranged-weapons)
+
 # Basic Materials
 
 You will need to have these FIRST to craft. (**NOT A STICK**)
@@ -99,7 +106,8 @@ You can craft your weapons using **Wood**, **Stone**, **Copper**, **Iron**, **Go
 - A slightly slow but average damaging weapon that does extra damage to undead mobs
 
 ![](https://img.gamewith.net/img/c17ae225edae43dd066750e56e151081.jpg)
-##Polearm Weapons
+
+## Polearm Weapons
 
 **Spear**
 - Slightly slow attack speed and slightly low damage, but the attack can hit foes from further away
@@ -165,5 +173,3 @@ You can craft your weapons using **Wood**, **Stone**, **Copper**, **Iron**, **Go
 - Not recommended to use for melee fights
 
 ![](https://img.gamewith.net/img/43172159719fc099481a234b17410ece.jpg)
-
-#
